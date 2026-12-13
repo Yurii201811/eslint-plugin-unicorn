@@ -29,6 +29,8 @@ ruleTest({
 			'/* @__PURE__ extra */',
 			'/* */',
 			'/* prettier-ignore */',
+			'/* oxfmt-ignore */',
+			'/* svelte-ignore a11y_autofocus */',
 			'/* @format */',
 			'/* * @prettier */',
 			'/*/ @ts-expect-error: Intentional fixture. */',

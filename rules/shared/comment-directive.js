@@ -19,6 +19,7 @@ const DIRECTIVE_PATTERNS = [
 	/^\s*node:coverage\s+(?:disable|enable)(?:\s|$)/v,
 	/^\s*(?:biome|deno|dprint|oxlint|prettier)-(?:ignore|lint-ignore|disable|enable)(?:-(?:line|next-line|start|end|file|all))?(?:\s|$)/v,
 	/^\s*stylelint-(?:disable|enable)\b/v,
+	/^\s*(?:oxfmt|svelte)-ignore(?:\s|$)/v,
 	// CSpell recognizes directives anywhere on a source line.
 	cspellDirectivePattern,
 	/\bLocalWords:/v,
